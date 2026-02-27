@@ -1,15 +1,4 @@
-# Machine-Learning-Projects - – Regression Series
-This repository contains a collection of Regression-based Machine Learning projects implemented using Python and Scikit-learn.
-
-Each project follows a structured machine learning workflow including:
-
-- Data Cleaning
-- Exploratory Data Analysis (EDA)
-- Feature Engineering
-- Model Training
-- Regularization Techniques
-- Model Evaluation & Comparison
-
+# Machine-Learning-Projects – Regression Series
 This repository demonstrates practical understanding of regression modeling, regularization, and model optimization techniques.
 
 ---
