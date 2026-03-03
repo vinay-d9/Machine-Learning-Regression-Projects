@@ -1,4 +1,4 @@
-# Machine-Learning-Projects – Regression Series
+# Machine-Learning-Regression-Projects – Regression Series
 This repository demonstrates practical understanding of regression modeling, regularization, and model optimization techniques.
 
 ---
